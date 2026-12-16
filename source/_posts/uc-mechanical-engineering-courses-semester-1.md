@@ -1,6 +1,7 @@
 ---
-title: 坎特伯雷大学机械工程硕士课程介绍——基于本人所选课程（Semester 1）
+title: 坎特伯雷大学机械工程硕士课程介绍（Semester 1）
 date: 2026-06-15 20:07:38
+updated: 2026-11-21 21:23:00
 categories: [Study Notes]
 tags: [University of Canterbury, Mechanical Engineering, Postgraduate]
 description: 基于本人 26S1 实际修读经历，介绍坎特伯雷大学机械工程硕士第一学期四门课程（ENME603 线性控制、ENME623 仪器与传感器、ENMT665 嵌入式软件、ENMT672 嵌入式电子与电源）的授课内容、考核方式与选课建议。
@@ -10,7 +11,7 @@ description: 基于本人 26S1 实际修读经历，介绍坎特伯雷大学机�
 本文中的课程评价均为本人在Semester 1修读期间的个人体会,带有主观性,不代表课程的客观水平。坎特伯雷大学的授课内容、考核方式与任课教授每年都可能调整,本文所述未必与你将来实际遇到的情况一致。以下内容仅供选课参考,具体请以学校官方课程大纲及最新通知为准。
 {% endnote %}
 
-# 坎特伯雷大学机械工程硕士课程介绍——基于本人所选课程（Semester 1）
+# 坎特伯雷大学机械工程硕士课程介绍（Semester 1）
 
 ---
 
