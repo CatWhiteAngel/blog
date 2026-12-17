@@ -6,8 +6,6 @@ tags: [University of Canterbury]
 description: 从学生签证获批到 UC 开课的完整时间线：eVisa 核对、注册与保险、NZTD 入境申报、手机卡—银行—IRD 依赖链、Metrocard 与开学第一周，附 COP 衔接授课硕士专节。
 ---
 
-# 从下签到开课——UC 授课硕士留学生落地全流程
-
 {% note warning %}
 **免责声明**：本文是个人经历与公开信息的整理，不构成任何移民、法律或财务建议。签证与入境政策、学校流程和各类收费随时可能调整，写作时准确的信息不保证在你阅读时依然有效，一切以 Immigration New Zealand 与 University of Canterbury 的官方发布为准；涉及签证的重要决定，请咨询持牌移民顾问（Licensed Immigration Adviser）。
 {% endnote %}

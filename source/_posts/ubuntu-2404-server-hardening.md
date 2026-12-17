@@ -1,20 +1,14 @@
 ---
 title: 云服务器到手第一件事——Ubuntu 24.04 安全加固实操
 date: 2026-07-26 14:13:00
-categories:
-  - Linux Security
-tags:
-  - Ubuntu
-  - SSH
-  - UFW
-  - fail2ban
+categories: [Linux Security]
+tags: [Ubuntu,SSH,UFW,fail2ban]
+description: 记录一台 Ubuntu 24.04 云服务器从首次登录到上线前的安全加固过程，涵盖 SSH 密钥认证、UFW 防火墙、Fail2ban 自动封禁、自动安全更新及各项配置的验证方法。
 ---
 
 {% note info %}
 作者声明：本文所有命令均在一台全新的 Ubuntu 24.04 云服务器上实际验证通过。软件版本迭代较快，若实际情况与本文描述存在差异，请以官方文档为准。
 {% endnote %}
-
-# 云服务器到手第一件事——Ubuntu 24.04 安全加固实操
 
 拿到一台新的云服务器，在部署任何业务之前，需要先完成基础的安全加固工作。本文记录了这台服务器从初始状态到具备基本防护能力的完整操作过程，适用于所有需要长期在公网运行服务的 Ubuntu 24.04 主机。
 

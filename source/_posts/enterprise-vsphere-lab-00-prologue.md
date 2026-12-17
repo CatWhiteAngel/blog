@@ -6,8 +6,6 @@ tags: [VMware, vSphere]
 description: 系列序章：以虚构企业砚行物流为背景，在一台 64 GB 笔记本上以嵌套虚拟化搭建 vSphere 8.0U3 企业平台（vCenter、vSAN、HA/DRS、AD/DNS/NTP），并厘清免费 ESXi 与 60 天评估授权的关键差别与全系列依赖链。
 ---
 
-# 从零搭建企业虚拟化平台0——序章：背景、目标架构与全虚拟实验的可行性
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

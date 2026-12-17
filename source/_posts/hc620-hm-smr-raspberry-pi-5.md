@@ -4,10 +4,8 @@ date: 2026-07-16 16:01:00
 updated: 2026-10-04 13:30:00
 categories: [Hardware]
 tags: [Raspberry Pi, SMR, Storage, Linux]
-description: 西数 Ultrastar DC HC620 是主机管理式 SMR（HM-SMR）硬盘，在 Windows 或未启用 zoned 块设备支持的 Linux 内核中无法正常作为块设备使用，二手价因此便宜到离谱。本文分析 HM-SMR 的原理与限制，并用树莓派 5 加 PCIe 转 SATA 扩展板把它完整跑起来：系统选择、内核支持验证、zone 勘察，以及 dm-zoned、btrfs zoned、f2fs 三种文件系统方案的实测对比。
+description: 西数 Ultrastar DC HC620 主机管理式叠瓦硬盘（HM-SMR）原理与实战。使用树莓派 5 搭配 PCIe 转 SATA 扩展板驱动 HC620，实测对比 dm-zoned + ext4、Btrfs zoned 和 F2FS 的性能、限制与适用场景。
 ---
-
-# Ultrastar DC HC620 分析与实战——树莓派 5 驱动主机管理式 SMR 硬盘
 
 在二手平台搜索大容量机械盘时，很容易见到这样一类商品：西数（HGST）Ultrastar DC HC620，14TB，氦气企业盘，价格明显低于同容量的普通企业盘，商品描述里通常只带一句含糊的"需专用系统"或"不支持普通电脑"。价格低并非盘本身有故障，而是因为它属于**主机管理式叠瓦盘（Host-Managed SMR，HM-SMR）**。这类盘接入 Windows 无法识别，接入未启用 zoned 块设备支持的 Linux 内核时，`lsblk` 中也不会出现盘符，树莓派官方系统的内核恰好属于后者。多数买家因此无法正常使用，二手价格随之维持在低位。
 
@@ -544,7 +542,10 @@ CONFIG_DM_ZONED=m         # 按需，方案一 dm-zoned
 CONFIG_ZONEFS_FS=m        # 按需，zonefs
 ```
 
-流程与官方文档的内核编译指南一致：拉取 `raspberrypi/linux` 对应分支，执行 `make bcm2712_defconfig`，然后在 `menuconfig` 中启用上述选项（Enable the block layer → Zoned block device support；Device Drivers → Multiple devices driver support → Device mapper support → Drive-managed zoned block device target support；File systems → zonefs），最后编译安装。完整的编译与长期维护流程（交叉编译环境、config fragment 脚本化、独立内核名安装布局、一行回滚、跟版节奏）我会另文展开。
+流程与官方文档的内核编译指南一致：拉取 `raspberrypi/linux` 对应分支，执行 `make bcm2712_defconfig`，然后在 `menuconfig` 中启用上述选项（Enable the block layer → Zoned block device support；Device Drivers → Multiple devices driver support → Device mapper support → Drive-managed zoned block device target support；File systems → zonefs），最后编译安装。
+
+完整的交叉编译、安装、验证、回滚与长期维护流程，详见续篇
+[树莓派 5 内核交叉编译速通——为 HM-SMR 硬盘启用 zoned 支持](https://www.catwhiteangel.com/raspberry-pi-5-kernel-cross-compile-zoned/)。
 
 需要注意的是，**自编内核不在 apt 更新体系内**，但维护工作可以做得比每次更新后被动重编更有条理。推荐的做法是编译时用 `LOCALVERSION` 起独立版本名（如 `-zoned`），内核镜像安装为独立文件（如 `/boot/firmware/kernel-zoned.img`），并在 `config.txt` 里用 `kernel=kernel-zoned.img` 指定加载。这样官方内核更新只覆盖它自己的 `kernel_2712.img`，与自编内核互不干扰，系统其余部分可以照常 `apt full-upgrade`。维护由此变成主动决定跟版节奏，例如按月跟进一次，交叉编译约消耗二十分钟机器时间，config 改动固化成 fragment 加构建脚本即可。代价是两次跟版之间内核无法获得安全补丁，因此该方案适合内网存储机，不适合暴露面大的场景。另外需要排除一个看似可行的思路：DKMS 式的模块外挂并不存在。`CONFIG_BLK_DEV_ZONED` 是编入内核本体的块层核心选项，`dm-zoned` 和 `zonefs` 模块都依赖它，因此不存在不重编内核的替代路径。
 

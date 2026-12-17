@@ -7,8 +7,6 @@ tags: [Active Directory, DNS, Windows Server]
 description: 部署一对冗余域控建立 AD 域，由 AD 集成 DNS 接管内网权威解析并与 OPNsense 完成解析权交接，再将 vCenter 以外部身份源方式接入 AD，替代单一 administrator@vsphere.local 账号的管理模式。
 ---
 
-# 从零搭建企业虚拟化平台7——身份：Active Directory 域控与 DNS 整合
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

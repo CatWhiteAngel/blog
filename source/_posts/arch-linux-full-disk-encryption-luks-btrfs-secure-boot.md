@@ -1,5 +1,5 @@
 ---
-title: Archlinux安装——UEFI 全盘加密（btrfs LUKS） 安全启动（systemd-boot UKI） TPM2自动解锁 基于ThinkPad X1 Carbon Gen 9（2021）
+title: Arch Linux 全盘加密——LUKS2、Btrfs、安全启动与 TPM2 自动解锁
 date: 2026-04-06 17:03:38
 categories: [Linux Security]
 tags: [Arch Linux, LUKS, Btrfs, Secure Boot, systemd-boot, TPM2]
@@ -9,8 +9,6 @@ description: 在 ThinkPad X1 Carbon Gen 9 上安装 Arch Linux 的完整记录�
 {% note info %}
 作者声明：本文整理自在 ThinkPad X1 Carbon Gen 9（2021）上的一次完整安装与日常使用过程，带有个人取舍，不代表唯一或最佳实践。详细信息请参考https://wiki.archlinuxcn.org/
 {% endnote %}
-
-# Archlinux安装——UEFI 全盘加密（btrfs LUKS） 安全启动（systemd-boot UKI） TPM2自动解锁 基于ThinkPad X1 Carbon Gen 9（2021）
 
 ## 0 这套架构在解决什么问题
 

@@ -6,8 +6,6 @@ tags: [GPG, YubiKey, Git, SSH]
 description: 五个工作环境（Windows、WSL、Arch Linux）共用一个 GPG 身份的完整配置：离线 Certify-only 主 key + 每台设备独立 subkey，让每个 commit 显示 Verified，并把设备丢失的影响收敛到吊销单把 subkey。
 ---
 
-# GPG 多设备提交签名——离线主 key + 每台设备独立 subkey
-
 我有五个工作环境——两台 Windows、各自的 WSL、外加一台 ArchLinux 笔记本——都要往同一个仓库推代码。需求是：让 GitHub 上每个 commit 都显示 Verified，同时多台机器之间的密钥要好管理、好吊销。如果图省事把同一把私钥拷到每台机器，丢一台就等于整个身份泄露，得吊销后所有机器重新配置一遍——这正是要避免的。
 
 这篇是整个配置过程的完整记录，供以后加设备、续期、处理设备丢失时翻阅，也供想搭同样结构的人参考。文中的密钥指纹（fingerprint）、key ID、keygrip 都不是机密，可以照抄；唯一的机密是主 key 的密码，只存在密码管理器里，不写进任何文件。

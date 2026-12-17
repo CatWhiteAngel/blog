@@ -3,9 +3,8 @@ title: 树莓派 5 内核交叉编译速通——为 HM-SMR 硬盘启用 zoned �
 date: 2026-07-23 18:31:00
 tags: [Raspberry Pi, Kernel Compilation, Cross Compilation, SMR]
 categories: [Hardware]
+description: 在 Ubuntu 上交叉编译树莓派 5 的 Linux 内核，启用 CONFIG_BLK_DEV_ZONED 支持，解决 Raspberry Pi OS 无法识别 HC620 等 HM-SMR 硬盘的问题，包含安装、验证、回滚与内核更新流程。
 ---
-
-# 树莓派 5 内核交叉编译速通——为 HM-SMR 硬盘启用 zoned 支持
 
 这是[Ultrastar DC HC620 分析与实战——树莓派 5 驱动主机管理式 SMR 硬盘](https://www.catwhiteangel.com/hc620-hm-smr-raspberry-pi-5/)的续篇。前文提过，Raspberry Pi OS 官方内核的 `bcm2712_defconfig` 没有启用 `CONFIG_BLK_DEV_ZONED`，主机管理式叠瓦（Host-Managed SMR，HM-SMR）盘接上以后，内核会直接拒绝为它创建块设备节点。所以想用 HC620，自己编译内核这一步省不掉。
 

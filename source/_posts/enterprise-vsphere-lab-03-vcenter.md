@@ -7,8 +7,6 @@ tags: [VMware, vCenter, vSphere]
 description: 部署 vCenter Server（VCSA）并组建数据中心与集群，把三台嵌套 ESXi 收归统一控制面；重点解决 vSAN 尚未建立时 VCSA 落在哪块存储上的自举问题，以及部署对 DNS 正反向解析与时间同步的硬性依赖。
 ---
 
-# 从零搭建企业虚拟化平台3——vCenter 与集群：部署 VCSA 与组建集群
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

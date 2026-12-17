@@ -7,8 +7,6 @@ tags: [NTP, w32time, Active Directory]
 description: 梳理以 AD 域控为核心的分层时间同步（w32time），复盘 AD CS 证书 NotBefore 落到未来导致 vCenter LDAPS 报错的时钟事故，补讲 vLCM 镜像管理，并以「实验 vs 生产」总差距清单收束全系列。
 ---
 
-# 从零搭建企业虚拟化平台8——收尾：时间同步、vLCM 镜像与全系列回顾
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

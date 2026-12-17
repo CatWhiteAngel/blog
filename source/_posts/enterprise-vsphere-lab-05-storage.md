@@ -7,8 +7,6 @@ tags: [VMware, vSAN, Storage]
 description: 用三台主机本地盘构建 vSAN 全闪共享存储，将 VCSA 通过 Storage vMotion 迁入 vSAN 并回收临时本地盘，闭合部署自举；另以 TrueNAS 提供 iSCSI/NFS 外置存储对照，比较超融合与传统外置两条路线的取舍。
 ---
 
-# 从零搭建企业虚拟化平台5——存储：vSAN 构建与外置 iSCSI/NFS 对照
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

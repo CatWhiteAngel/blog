@@ -11,7 +11,12 @@ description: 基于本人 26S1 实际修读经历，介绍坎特伯雷大学机�
 本文中的课程评价均为本人在Semester 1修读期间的个人体会,带有主观性,不代表课程的客观水平。坎特伯雷大学的授课内容、考核方式与任课教授每年都可能调整,本文所述未必与你将来实际遇到的情况一致。以下内容仅供选课参考,具体请以学校官方课程大纲及最新通知为准。
 {% endnote %}
 
-# 坎特伯雷大学机械工程硕士课程介绍（Semester 1）
+{% note info %}
+**📚 导航**
+
+- **坎特伯雷大学机械工程硕士课程介绍（Semester 1）　← 本篇**
+- [坎特伯雷大学机械工程硕士课程介绍（Semester 2）](https://www.catwhiteangel.com/uc-mechanical-engineering-courses-semester-2/)
+{% endnote %}
 
 ---
 
@@ -27,7 +32,7 @@ description: 基于本人 26S1 实际修读经历，介绍坎特伯雷大学机�
 
 第一阶段（Lecture 1–11，对应 Test 1 范围）以基础内容为主：
 
-- State Space Equations 状态空间方程的建立与表示
+- State Space Equations [状态空间方程的建立与表示](https://www.catwhiteangel.com/linear-systems-control-state-1-space-equations/)
 - Non-uniqueness of States & Modal Transform 状态的非唯一性与模态变换
 - Transfer Function ↔ State Space 传递函数与状态空间互转（含可控标准型 CCF）
 - Discrete Time Systems 离散时间系统

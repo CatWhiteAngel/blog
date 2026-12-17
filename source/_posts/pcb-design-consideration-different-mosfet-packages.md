@@ -6,8 +6,6 @@ tags: [PCB Design, MOSFET, Electronics]
 description: 记录一次因 MOSFET 封装引脚排列不一致（G-S-D 误用为 D-G-S）导致体二极管正偏短路的排查过程：限流电源如何兜住这类错误、用万用表二极管档反推源漏极，以及避免封装引脚错配的核对习惯。
 ---
 
-# PCB设计注意事项——MOSFET的不同封装
-
 在最近的PCB设计中，我遇到了一个典型但极易被忽略的硬件错误，特此记录以作备忘。这个项目涉及到一个基础的低侧开关（low-side switch）电路，使用 N 沟道 MOSFET 来驱动一个 LED 负载。
 
 ## 1 现象与问题诊断

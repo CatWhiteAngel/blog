@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
 
-Disallow: /js/
-Disallow: /css/
-
 Sitemap: https://www.catwhiteangel.com/sitemap.xml

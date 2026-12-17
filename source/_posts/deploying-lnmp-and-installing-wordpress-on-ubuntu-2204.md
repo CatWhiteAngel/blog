@@ -10,8 +10,6 @@ description: 在 Ubuntu 24.04 上部署 LNMP（Nginx + MySQL 8.0 + PHP 8.3）并
 作者声明：在本文发布时间，本人完整测试了以下所有指令均可正常使用，所有服务能够成功部署。但软件更新迭代速度较快，如软件配置与本文存在差异，以其官方手册为准。
 {% endnote %}
 
-# 在Ubuntu24.04上部署LNMP并安装WordPress
-
 LNMP系统架构：
 
 - Linux：操作系统————Ubuntu24.04

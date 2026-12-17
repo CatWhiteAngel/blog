@@ -7,8 +7,6 @@ tags: [VMware, ESXi]
 description: 在 VMware Workstation 上安装三台嵌套 ESXi 8.0U3：讲清评估模式与内嵌免费授权镜像的区别（免费版无法接入 vCenter），完成管理网络与主机时间配置，并处理嵌套环境必须放开的二层安全策略。
 ---
 
-# 从零搭建企业虚拟化平台2——计算：三台嵌套 ESXi
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

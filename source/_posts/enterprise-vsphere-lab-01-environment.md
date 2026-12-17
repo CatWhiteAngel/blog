@@ -7,8 +7,6 @@ tags: [VMware, ESXi, OPNsense, VLAN]
 description: 确定贯穿全系列的网段、VLAN 与命名规划，配置 VMware Workstation 宿主虚拟网络与中继干道，部署 OPNsense 承担出网、网段间路由，以及 AD 上线之前的临时 DNS 与 NTP，为嵌套 vSphere 实验打好网络底座。
 ---
 
-# 从零搭建企业虚拟化平台1——实验环境搭建：地址规划、宿主网络与 OPNsense 边界
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 

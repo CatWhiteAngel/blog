@@ -7,8 +7,6 @@ tags: [VMware, vSphere, HA, DRS]
 description: 配置 vSphere HA 与 DRS：先补齐 vMotion 专用网络（VLAN 20），再依次启用 DRS 负载均衡与 HA 主机故障自动重启，最后实际关停一台主机演示 HA 故障切换全过程与接管时间。
 ---
 
-# 从零搭建企业虚拟化平台6——高可用：vSphere HA 与 DRS 配置与故障演示
-
 {% note info %}
 **📚 从零搭建企业虚拟化平台 · 全系列导航**
 
